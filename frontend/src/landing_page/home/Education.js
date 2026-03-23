@@ -58,7 +58,12 @@ function Education() {
             covering everything from the basics to advanced trading.
           </p>
 
-          <a href="#" style={{ textDecoration: "none" }}>
+          <a
+            href="https://zerodha.com/varsity/"
+            target="_blank"
+            rel="noreferrer"
+            style={{ textDecoration: "none" }}
+          >
             Varsity{" "}
             <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
           </a>
@@ -68,7 +73,12 @@ function Education() {
             India for all your market related queries.
           </p>
 
-          <a href="#" style={{ textDecoration: "none" }}>
+          <a
+            href="https://tradingqna.com/"
+            target="_blank"
+            rel="noreferrer"
+            style={{ textDecoration: "none" }}
+          >
             TradingQ&A{" "}
             <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
           </a>

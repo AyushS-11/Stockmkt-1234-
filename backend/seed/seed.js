@@ -4,6 +4,7 @@ const { watchlist, holdings, positions } = require('./data');
 const Watchlist = require('../models/watchlist.model');
 const Holding = require('../models/holding.model');
 const Position = require('../models/position.model');
+const Order = require('../models/order.model');
 
 const uri = process.env.MONGO_URL;
 
@@ -21,6 +22,7 @@ async function seed() {
     await Watchlist.deleteMany({});
     await Holding.deleteMany({});
     await Position.deleteMany({});
+    await Order.deleteMany({});
 
     // Insert seed data
     await Watchlist.insertMany(watchlist);
@@ -36,4 +38,3 @@ async function seed() {
 }
 
 seed();
-

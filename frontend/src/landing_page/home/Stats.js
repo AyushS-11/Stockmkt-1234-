@@ -1,4 +1,5 @@
-// import React from "react";
+import React from "react";
+import { Link } from "react-router-dom";
 
 function Stats() {
   return (
@@ -43,15 +44,15 @@ function Stats() {
           />
 
           <div className="text-center mt-4">
-            <a href="#" className="mx-5" style={{ textDecoration: "none" }}>
+            <Link to="/products" className="mx-5" style={{ textDecoration: "none" }}>
               Explore our products{" "}
               <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
-            </a>
+            </Link>
 
-            <a href="#" style={{ textDecoration: "none" }}>
+            <Link to="/dashboard" style={{ textDecoration: "none" }}>
               Try Kite demo{" "}
               <i className="fa fa-long-arrow-right" aria-hidden="true"></i>
-            </a>
+            </Link>
           </div>
         </div>
 

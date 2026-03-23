@@ -1,6 +1,7 @@
 const mongoose = require('mongoose');
 
 const PositionSchema = new mongoose.Schema({
+  side: { type: String, enum: ['BUY', 'SELL'], default: 'BUY' },
   product: { type: String },
   name: { type: String, required: true },
   qty: { type: Number, required: true },
@@ -12,4 +13,3 @@ const PositionSchema = new mongoose.Schema({
 }, { timestamps: true });
 
 module.exports = mongoose.model('Position', PositionSchema);
-

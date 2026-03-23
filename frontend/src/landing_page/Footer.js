@@ -135,29 +135,29 @@ function Footer() {
             <Link to="/about" className="text-decoration-none d-block text-muted">About</Link>
             <Link to="/products" className="text-decoration-none d-block text-muted">Products</Link>
             <Link to="/pricing" className="text-decoration-none d-block text-muted">Pricing</Link>
-            <a href="#" className="text-decoration-none d-block text-muted">Referral programme</a>
-            <a href="#" className="text-decoration-none d-block text-muted">Careers</a>
-            <a href="#" className="text-decoration-none d-block text-muted">Zerodha.tech</a>
-            <a href="#" className="text-decoration-none d-block text-muted">Press & media</a>
-            <a href="#" className="text-decoration-none d-block text-muted">Zerodha cares (CSR)</a>
+            <a href="https://zerodha.com/refer/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Referral programme</a>
+            <a href="https://careers.zerodha.com/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Careers</a>
+            <a href="https://zerodha.tech/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Zerodha.tech</a>
+            <a href="https://zerodha.com/media/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Press & media</a>
+            <a href="https://zerodha.com/z-connect/general/zerodha-cares" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Zerodha cares (CSR)</a>
           </div>
 
           {/* Support */}
           <div className="col-md-3 mb-4">
             <h6>Support</h6>
             <Link to="/support" className="text-decoration-none d-block text-muted">Contact</Link>
-            <a href="#" className="text-decoration-none d-block text-muted">Support portal</a>
-            <a href="#" className="text-decoration-none d-block text-muted">Z-Connect blog</a>
-            <a href="#" className="text-decoration-none d-block text-muted">List of charges</a>
-            <a href="#" className="text-decoration-none d-block text-muted">Downloads & resources</a>
+            <a href="https://support.zerodha.com/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Support portal</a>
+            <a href="https://zerodha.com/z-connect/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Z-Connect blog</a>
+            <a href="https://zerodha.com/charges/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">List of charges</a>
+            <a href="https://zerodha.com/resources/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Downloads & resources</a>
           </div>
 
           {/* Account */}
           <div className="col-md-3 mb-4">
             <h6>Account</h6>
             <Link to="/signup" className="text-decoration-none d-block text-muted">Open an account</Link>
-            <a href="#" className="text-decoration-none d-block text-muted">Fund transfer</a>
-            <a href="#" className="text-decoration-none d-block text-muted">60 day challenge</a>
+            <a href="https://support.zerodha.com/category/funds/fund-withdrawal-and-transfer" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">Fund transfer</a>
+            <a href="https://zerodha.com/60-day-challenge/" target="_blank" rel="noreferrer" className="text-decoration-none d-block text-muted">60 day challenge</a>
           </div>
 
         </div>

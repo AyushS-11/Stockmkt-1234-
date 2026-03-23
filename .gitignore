@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+
+node_modules/
+backend/node_modules/
+
+.env
+backend/.env
+
+build/
+frontend/build/
+coverage/

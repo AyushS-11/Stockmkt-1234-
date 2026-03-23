@@ -1,46 +1,52 @@
 import React from "react";
 
-const positionsData = [
-  { product: "CNC", instrument: "EVEREADY", qty: 2, avg: 316.27, ltp: 312.35, pnl: -7.84, chg: "-1.24%" },
-  { product: "CNC", instrument: "JUBLFOOD", qty: 1, avg: 3124.75, ltp: 3082.65, pnl: -42.10, chg: "-1.35%" },
-];
-
-function Positions() {
+function Positions({ positions }) {
   return (
     <div className="positions-container">
-      <h5 className="positions-title">Positions (2)</h5>
+      <h5 className="positions-title">Positions ({positions.length})</h5>
       <div className="positions-table-wrapper">
         <table className="positions-table">
           <thead>
             <tr>
+              <th>Side</th>
               <th>Product</th>
               <th>Instrument</th>
               <th>Qty</th>
               <th>Avg</th>
               <th>LTP</th>
-              <th>P&L</th>
+              <th>P&amp;L</th>
               <th>Chg</th>
             </tr>
           </thead>
           <tbody>
-            {positionsData.map((pos, index) => (
-              <tr key={index}>
-                <td>{pos.product}</td>
-                <td><strong>{pos.instrument}</strong></td>
-                <td>{pos.qty}</td>
-                <td>{pos.avg.toFixed(2)}</td>
-                <td>{pos.ltp.toFixed(2)}</td>
-                <td className={pos.pnl >= 0 ? "positive" : "negative"}>
-                  {pos.pnl >= 0 ? "+" : ""}{pos.pnl.toFixed(2)}
-                </td>
-                <td className={pos.chg.includes("+") ? "positive" : "negative"}>
-                  {pos.chg}
-                </td>
-              </tr>
-            ))}
+            {positions.map((pos) => {
+              const pnl = (Number(pos.price || 0) - Number(pos.avg || 0)) * Number(pos.qty || 0);
+
+              return (
+                <tr key={pos._id || `${pos.name}-${pos.createdAt}`}>
+                  <td className={pos.side === "BUY" ? "positive" : "negative"}>{pos.side || "BUY"}</td>
+                  <td>{pos.product}</td>
+                  <td><strong>{pos.name}</strong></td>
+                  <td>{pos.qty}</td>
+                  <td>{Number(pos.avg || 0).toFixed(2)}</td>
+                  <td>{Number(pos.price || 0).toFixed(2)}</td>
+                  <td className={pnl >= 0 ? "positive" : "negative"}>
+                    {pnl >= 0 ? "+" : ""}
+                    {pnl.toFixed(2)}
+                  </td>
+                  <td className={String(pos.day || "").includes("+") ? "positive" : "negative"}>
+                    {pos.day || "0.00%"}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </div>
+
+      {!positions.length ? (
+        <p className="table-empty-text">No positions yet. Your executed trades will show here.</p>
+      ) : null}
     </div>
   );
 }

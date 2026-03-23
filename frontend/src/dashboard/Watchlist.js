@@ -1,62 +1,86 @@
-import React, { useState } from "react";
+import React, { useMemo, useState } from "react";
 
-const stocks = [
-  { name: "INFY", price: 1555.45, change: -0.60, percent: -0.39 },
-  { name: "ONGC", price: 116.8, change: -0.15, percent: -0.13 },
-  { name: "TCS", price: 3194.8, change: -0.25, percent: -0.01 },
-  { name: "NTPC", price: 144.2, change: -0.10, percent: -0.07 },
-  { name: "HINDTECH", price: 256.4, change: 2.30, percent: 0.90 },
-  { name: "WIPRO", price: 577.75, change: 1.25, percent: 0.22 },
-  { name: "M&M", price: 779.8, change: -0.20, percent: -0.03 },
-  { name: "RELIANCE", price: 2112.4, change: 4.60, percent: 0.22 },
-  { name: "HUL", price: 512.4, change: 1.40, percent: 0.27 },
-];
-
-function Watchlist() {
+function Watchlist({ stocks, onTrade, isLoading }) {
   const [hoveredStock, setHoveredStock] = useState(null);
+
+  const marketStats = useMemo(() => {
+    return stocks.reduce(
+      (accumulator, stock) => {
+        if (stock.isDown) {
+          accumulator.losers += 1;
+        } else {
+          accumulator.gainers += 1;
+        }
+
+        return accumulator;
+      },
+      { gainers: 0, losers: 0 }
+    );
+  }, [stocks]);
 
   return (
     <div className="watchlist">
       <div className="market-indices">
         <div className="index">
-          <span className="index-name">NIFTY 50</span>
-          <span className="index-value">0.00</span>
-          <span className="index-change">0.00 (0.00%)</span>
+          <span className="index-name">Watchlist</span>
+          <span className="index-value">{stocks.length}</span>
+          <span className="index-change">
+            {marketStats.gainers} up / {marketStats.losers} down
+          </span>
         </div>
         <div className="index">
-          <span className="index-name">SENSEX</span>
-          <span className="index-value">0.00</span>
-          <span className="index-change">0.00 (0.00%)</span>
+          <span className="index-name">Status</span>
+          <span className="index-value">{isLoading ? "Syncing" : "Live"}</span>
+          <span className="index-change">Mongo-backed dashboard</span>
         </div>
       </div>
+
       <div className="search-box">
         <input type="text" placeholder="Search eg: infy, bse, nifty fut weekly, gold mcx" />
-        <span className="search-count">9 / 50</span>
+        <span className="search-count">{stocks.length} / 50</span>
       </div>
+
       <div className="stock-list">
+        {!stocks.length && !isLoading ? (
+          <div className="empty-state">No watchlist stocks found.</div>
+        ) : null}
+
         {stocks.map((stock, index) => (
-          <div 
-            key={index} 
+          <div
+            key={stock._id || stock.name}
             className="stock-item"
             onMouseEnter={() => setHoveredStock(index)}
             onMouseLeave={() => setHoveredStock(null)}
           >
-            <span className={`stock-name ${stock.change >= 0 ? 'positive' : 'negative'}`}>{stock.name}</span>
+            <span className={`stock-name ${stock.isDown ? "negative" : "positive"}`}>
+              {stock.name}
+            </span>
+
             {hoveredStock === index ? (
               <div className="stock-actions">
-                <button className="btn-buy">B</button>
-                <button className="btn-sell">S</button>
-                <button className="btn-chart">📊</button>
-                <button className="btn-percent">%</button>
-                <button className="btn-delete">🗑️</button>
+                <button type="button" className="btn-buy" onClick={() => onTrade("BUY", stock)}>
+                  B
+                </button>
+                <button type="button" className="btn-sell" onClick={() => onTrade("SELL", stock)}>
+                  S
+                </button>
+                <button type="button" className="btn-chart">
+                  📊
+                </button>
+                <button type="button" className="btn-percent">
+                  %
+                </button>
+                <button type="button" className="btn-delete">
+                  🗑️
+                </button>
               </div>
             ) : (
               <>
-                <span className={`stock-change ${stock.change >= 0 ? 'positive' : 'negative'}`}>
-                  <span style={{ marginRight: '3px' }}>{stock.change >= 0 ? '▲' : '▼'}</span>
-                  {stock.change >= 0 ? '+' : ''}{stock.percent}%
+                <span className={`stock-change ${stock.isDown ? "negative" : "positive"}`}>
+                  <span style={{ marginRight: "3px" }}>{stock.isDown ? "▼" : "▲"}</span>
+                  {stock.percent}
                 </span>
-                <span className="stock-price">{stock.price.toFixed(2)}</span>
+                <span className="stock-price">{Number(stock.price || 0).toFixed(2)}</span>
               </>
             )}
           </div>

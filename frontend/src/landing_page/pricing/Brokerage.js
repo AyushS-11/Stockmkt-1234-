@@ -5,7 +5,7 @@ function Brokerage() {
     <div className="container">
       <div className="row p-5 mt-5 text-center border-top">
         <div className="col-8 p-4">
-          <a href="#" style={{ textDecoration: "none" }}>
+          <a href="https://zerodha.com/brokerage-calculator/" target="_blank" rel="noreferrer" style={{ textDecoration: "none" }}>
             <h3 className="fs-5 text-primary">Brokerage calculator</h3>
           </a>
           <ul
@@ -31,7 +31,7 @@ function Brokerage() {
           </ul>
         </div>
         <div className="col-4 p-4">
-          <a href="#" style={{ textDecoration: "none" }}>
+          <a href="https://zerodha.com/charges/" target="_blank" rel="noreferrer" style={{ textDecoration: "none" }}>
             <h3 className="fs-5 text-primary">List of charges</h3>
           </a>
         </div>
