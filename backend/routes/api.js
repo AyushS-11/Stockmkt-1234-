@@ -4,6 +4,8 @@ const Watchlist = require("../models/watchlist.model");
 const Holding = require("../models/holding.model");
 const Position = require("../models/position.model");
 const Order = require("../models/order.model");
+const User = require("../models/user.model");
+const crypto = require("crypto");
 
 function formatPercent(value) {
   const sign = value > 0 ? "+" : "";
@@ -30,8 +32,60 @@ function normalizeTradePayload(body) {
   };
 }
 
+function normalizeEmail(email) {
+  return String(email || "").trim().toLowerCase();
+}
+
+function hashPassword(password, salt) {
+  return crypto.scryptSync(password, salt, 64).toString("hex");
+}
+
 router.get("/health", (req, res) => {
   res.json({ status: "ok", time: new Date() });
+});
+
+router.post("/signup", async (req, res) => {
+  const email = normalizeEmail(req.body.email);
+  const password = String(req.body.password || "");
+
+  if (!email) {
+    return res.status(400).json({ error: "Email is required" });
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return res.status(400).json({ error: "Enter a valid email address" });
+  }
+
+  if (password.length < 6) {
+    return res.status(400).json({ error: "Password must be at least 6 characters" });
+  }
+
+  try {
+    const existingUser = await User.findOne({ email });
+
+    if (existingUser) {
+      return res.status(409).json({ error: "Email is already registered" });
+    }
+
+    const salt = crypto.randomBytes(16).toString("hex");
+    const passwordHash = hashPassword(password, salt);
+
+    const user = await User.create({
+      email,
+      passwordHash,
+      passwordSalt: salt,
+    });
+
+    return res.status(201).json({
+      message: "Signup successful",
+      user: {
+        id: user._id,
+        email: user.email,
+      },
+    });
+  } catch (error) {
+    return res.status(500).json({ error: "Failed to create account" });
+  }
 });
 
 router.get("/watchlist", async (req, res) => {

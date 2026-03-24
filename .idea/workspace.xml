@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9d8a9b7a-c53b-4f23-b1e8-936f0ff8e025" name="Changes" comment="database added">
+      <change afterPath="$PROJECT_DIR$/dashboard/public/img_1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/routes/api.js" beforeDir="false" afterPath="$PROJECT_DIR$/backend/routes/api.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dashboard/public/logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/dashboard/TopBar.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/dashboard/TopBar.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/Footer.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/Footer.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/OpenAccount.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/OpenAccount.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/about/AboutPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/about/AboutPage.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/about/Hero.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/about/Hero.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/about/Team.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/about/Team.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/home/Hero.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/home/Hero.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/home/HomePage.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/home/HomePage.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/home/Navbar.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/home/Navbar.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/pricing/Brokerage.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/pricing/Brokerage.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/pricing/PricingPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/pricing/PricingPage.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/products/ProductsPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/products/ProductsPage.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/products/Universe.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/products/Universe.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/signup/Signup.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/signup/Signup.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/support/CreateTicket.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/support/CreateTicket.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/landing_page/support/Hero.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/landing_page/support/Hero.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/ayushsarode/Desktop/stockmkt" value="3B9NTlRGPzIeJ4DnH2JO2MKdAYS" />
+    </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="chat-panel" value="GPT-4.1" />
+      <entry key="agent-panel" value="GPT-4.1" />
+    </selectedModels>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="87883" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;AyushS-11&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/AyushS-11/Stockmkt-final.git&quot;,
+    &quot;accountId&quot;: &quot;24d1b302-4316-41e7-aab1-d5e5bd15198e&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3B9NTlRGPzIeJ4DnH2JO2MKdAYS" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;ToolWindow.GitHub Copilot Chat.ShowToolbar&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9d8a9b7a-c53b-4f23-b1e8-936f0ff8e025" name="Changes" comment="" />
+      <created>1773897335762</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773897335762</updated>
+    </task>
+    <task id="LOCAL-00001" summary="database added">
+      <option name="closed" value="true" />
+      <created>1773912496291</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1773912496291</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="database added" />
+    <option name="LAST_COMMIT_MESSAGE" value="database added" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

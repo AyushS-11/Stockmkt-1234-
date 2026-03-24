@@ -1,6 +1,6 @@
 import React from "react";
 
-const supportArticleUrl = "https://support.zerodha.com/";
+const supportArticleUrl = "https://support.stockzen.com/";
 const linkStyle = {
   textDecoration: "none",
   lineHeight: "2.2",
@@ -36,11 +36,11 @@ function CreateTicket() {
           </a>
           <br />
           <a href={supportArticleUrl} target="_blank" rel="noreferrer" style={linkStyle}>
-            Charges at Zerodha
+            Charges at StockZen
           </a>
           <br />
           <a href={supportArticleUrl} target="_blank" rel="noreferrer" style={linkStyle}>
-            Zerodha IDFC FIRST Bank 3-in-1 Account
+            StockZen IDFC FIRST Bank 3-in-1 Account
           </a>
           <br />
           <a href={supportArticleUrl} target="_blank" rel="noreferrer" style={linkStyle}>
@@ -50,7 +50,7 @@ function CreateTicket() {
         
         <div className="col-4 p-4">
           <h5 className="mb-3">
-            <i className="fa fa-user" aria-hidden="true"></i> Your Zerodha Account
+            <i className="fa fa-user" aria-hidden="true"></i> Your StockZen Account
           </h5>
           <a href={supportArticleUrl} target="_blank" rel="noreferrer" style={linkStyle}>
             Account Modification and Segment Addition

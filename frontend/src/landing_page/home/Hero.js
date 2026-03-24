@@ -1,6 +1,18 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
-function Hero() {
+function Hero({ onSignUp, isNavigating = false }) {
+  const navigate = useNavigate();
+
+  const handleSignupClick = () => {
+    if (isNavigating) return;
+    if (onSignUp) {
+      onSignUp();
+      return;
+    }
+    navigate("/signup");
+  };
+
   return (
     <div className="container p-5 mb-5">
       <div className="row text-center">
@@ -23,12 +35,14 @@ function Hero() {
 
         {/* Button */}
         <button
-          className="btn btn-primary fs-5 mb-5"
+          className="cta-signup-btn fs-5 mb-5"
           style={{
             width: "200px",
             display: "block",
             margin: "0 auto"
           }}
+          onClick={handleSignupClick}
+          disabled={isNavigating}
         >
           Signup Now
         </button>

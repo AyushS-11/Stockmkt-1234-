@@ -4,7 +4,7 @@ function Universe() {
   return (
     <div className="container mt-5 mb-5">
       <div className="row text-center">
-        <h2 className="mb-3">The Zerodha Universe</h2>
+        <h2 className="mb-3">The StockZen Universe</h2>
         <p className="text-muted mb-5">
           Extend your trading and investment experience even further with our
           partner platforms
@@ -28,7 +28,7 @@ function Universe() {
 
       <div className="row text-center mb-5">
         <div className="col-4 p-4">
-          <img src="/media/zerodhaFundhouse.png" alt="Zerodha Fund House" style={{ height: "50px" }} />
+          <img src="/media/zerodhaFundhouse.png" alt="StockZen Fund House" style={{ height: "50px" }} />
           <p className="text-muted mt-3" style={{ fontSize: "0.9rem" }}>Asset management</p>
         </div>
         <div className="col-4 p-4">

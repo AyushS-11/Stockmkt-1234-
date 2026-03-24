@@ -1,0 +1,19 @@
+.home-page-shell {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.home-page-shell--exit {
+  animation: homeExit 420ms ease forwards;
+}
+
+@keyframes homeExit {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}

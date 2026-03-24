@@ -11,10 +11,21 @@ function Navbar() {
 
         <Link className="navbar-brand" to="/">
           <img
-            src="/media/logo.svg"
-            alt="Logo"
-            style={{ width: "150px" }}
+            src="/img_1.png"
+            alt="stockZen logo"
+            style={{ width: "40px", marginRight: "10px" }}
           />
+          <span
+            style={{
+              color: "#387ed1",
+              fontSize: "2rem",
+              fontWeight: 600,
+              letterSpacing: "-0.03em",
+              lineHeight: 1,
+            }}
+          >
+            stockZen
+          </span>
         </Link>
 
         <button
